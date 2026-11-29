@@ -6,7 +6,7 @@ Welcome! Check out the links below to view my projects.
 
 | App | What | Download |
 |---|---|---|
-| [Notetaker](https://github.com/donde94/Software/tree/main/Notetaker) | Save quotes from books (photo and typed) (Android) | [APK](https://github.com/donde94/Software/releases?q=notetaker) |
+| [BETA-Notetaker](https://github.com/donde94/Software/tree/main/Notetaker) | Save quotes from books (photo and typed) (Android) | [APK](https://github.com/donde94/Software/releases?q=notetaker) |
 ## Game Projects
 <h1>Carmina Mortis (in active development)</h1>
 <h3>Slow, isometric ARPG with Dark Souls grim feel and religious fanaticism theme, inspired by games like Diablo & Dark Souls but striving for exploration and story more than just slaying enemies for loot.</h3>
