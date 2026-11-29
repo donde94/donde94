@@ -2,7 +2,10 @@
 Welcome! Check out the links below to view my projects.  
 *Korento stands for "Dragonfly" in Finnish language*. 📫 [YouTube](https://www.youtube.com/@KorentoInteractive)  
 ## Software and Apps
-https://github.com/donde94/Software
+| App | What | Download |
+|---|---|---|
+| [Notetaker](Notetaker) | Save quotes from books (Android) | [APK](../../releases?q=notetaker) |
+
   
 ## Game Projects
 <h1>Carmina Mortis (in active development)</h1>
