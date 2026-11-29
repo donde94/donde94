@@ -2,7 +2,7 @@
 Welcome! Check out the links below to view my projects.  
 *Korento stands for "Dragonfly" in Finnish language*. 📫 [YouTube](https://www.youtube.com/@KorentoInteractive)  
 ## Software and Apps
-[Browse all apps →](https://github.com/donde94/Software)
+<h2>[Browse all apps →](https://github.com/donde94/Software)</h2>
 
 | App | What | Download |
 |---|---|---|
