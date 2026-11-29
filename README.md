@@ -1,7 +1,10 @@
 # Korento Interactive 
 Welcome! Check out the links below to view my projects.  
 *Korento stands for "Dragonfly" in Finnish language*. 📫 [YouTube](https://www.youtube.com/@KorentoInteractive)  
-## Projects
+## Software and Apps
+https://github.com/donde94/Software
+  
+## Game Projects
 <h1>Carmina Mortis (in active development)</h1>
 <h3>Slow, isometric ARPG with Dark Souls grim feel and religious fanaticism theme, inspired by games like Diablo & Dark Souls but striving for exploration and story more than just slaying enemies for loot.</h3>
 <h3>EARLY PROTOTYPE VIDEO:</h3> https://www.youtube.com/watch?v=v8YCrRBdSWw
