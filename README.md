@@ -19,7 +19,13 @@ Welcome! Check out the links below to view my projects.
 | [BETA-Notetaker](https://github.com/donde94/Software/releases/tag/notetaker-v0.55) | Save quotes from books (photo and typed) (Android) | [APK](https://github.com/donde94/Software/releases?q=notetaker) |
 
 > **Runeforge** runs entirely in your web browser. No download or installation required.
-## Game Projects
+<table>
+<tr>
+<td width="50%" align="center"><a href="https://home.korento.workers.dev/runeforge/"><img src="https://home.korento.workers.dev/runeforge/images/cover.webp" alt="Runeforge: RPG HUD designer" width="100%" /></a><br><b><a href="https://home.korento.workers.dev/runeforge/">Runeforge ▸</a></b><br><sub>RPG HUD designer · free in your browser</sub></td>
+<td width="50%" align="center"><a href="https://home.korento.workers.dev/carmina/"><img src="https://home.korento.workers.dev/carmina/images/spell-hud.webp" alt="Carmina Mortis: dark atmospheric ARPG" width="100%" /></a><br><b><a href="https://home.korento.workers.dev/carmina/">Carmina Mortis ▸</a></b><br><sub>Dark atmospheric ARPG · in development</sub></td>
+</tr>
+</table>
+
 <h1>Carmina Mortis (in active development)</h1>
 <h3>Slow, isometric ARPG with Dark Souls grim feel and religious fanaticism theme, inspired by games like Diablo & Dark Souls but striving for exploration and story more than just slaying enemies for loot.</h3>
 <h3>EARLY PROTOTYPE VIDEO:</h3> https://www.youtube.com/watch?v=v8YCrRBdSWw
