@@ -2,9 +2,15 @@
 Welcome! Check out the links below to view my projects.  
 *Korento stands for "Dragonfly" in Finnish language*.
 
-## 🌐 Official website & portfolio: [home.korento.workers.dev](https://home.korento.workers.dev)
+<a href="https://home.korento.workers.dev"><img src="korentobanner1.png" width="100%" alt="Korento Interactive: visit the official website" /></a>
 
-[![YouTube](https://img.shields.io/badge/YouTube-Korento%20Interactive-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@KorentoInteractive)
+<p align="center">
+  <a href="https://home.korento.workers.dev"><img height="56" alt="Visit the official website" src="https://img.shields.io/badge/%E2%96%B6%20Visit%20the%20official%20website-home.korento.workers.dev-D9A44A?style=for-the-badge&labelColor=1a120a" /></a>
+</p>
+<p align="center"><b>Games · Runeforge HUD designer · Devlog · Apps</b></p>
+<p align="center">
+  <a href="https://www.youtube.com/@KorentoInteractive"><img alt="YouTube" src="https://img.shields.io/badge/YouTube-Korento%20Interactive-FF0000?style=for-the-badge&logo=youtube&logoColor=white" /></a>
+</p>
 
 ## Software and Apps
 ### [Browse all apps →](https://github.com/donde94/Software)
