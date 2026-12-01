@@ -22,7 +22,7 @@ Welcome! Check out the links below to view my projects.
 > **Runeforge** runs entirely in your web browser. No download or installation required.
 <table>
 <tr>
-<td width="50%" align="center"><a href="https://home.korento.workers.dev/carmina-studio/"><img src="https://home.korento.workers.dev/carmina-studio/images/thumbnail.webp?v=2" alt="Carmina Studio" height="220" /></a><br><b><a href="https://home.korento.workers.dev/carmina-studio/">Carmina Studio ▸</a></b><br><sub>Windows app · dark-ambient music studio · V5</sub></td>
+<td width="50%" align="center"><a href="https://home.korento.workers.dev/carmina-studio/"><img src="https://home.korento.workers.dev/carmina-studio/images/thumbnail.webp?v=3" alt="Carmina Studio" height="220" /></a><br><b><a href="https://home.korento.workers.dev/carmina-studio/">Carmina Studio ▸</a></b><br><sub>Windows app · dark-ambient music studio · V5</sub></td>
 <td width="50%" align="center"><a href="https://home.korento.workers.dev/carmina/"><img src="https://home.korento.workers.dev/carmina/images/spell-hud.webp" alt="Carmina Mortis" height="220" /></a><br><b><a href="https://home.korento.workers.dev/carmina/">Carmina Mortis ▸</a></b><br><sub>Dark atmospheric ARPG · in development</sub></td>
 </tr>
 <tr>
