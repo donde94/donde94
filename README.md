@@ -17,7 +17,7 @@ Welcome! Check out the links below to view my projects.
 |---|---|---|
 | [Runeforge (Beta)](https://home.korento.workers.dev/runeforge/) | RPG HUD designer: bars, orbs, frames & menus, PNG export (web app) | [Open in browser](https://home.korento.workers.dev/runeforge/) |
 | [BETA-Notetaker](https://github.com/donde94/Software/releases/tag/notetaker-v0.55) | Save quotes from books (photo and typed) (Android) | [APK](https://github.com/donde94/Software/releases?q=notetaker) |
-| [Carmina Studio V4](https://home.korento.workers.dev/software/#carmina-studio) | Dark-ambient music sketchpad: drones, choirs, arrangement & effects (Windows) | [EXE](https://github.com/donde94/Software/releases/download/carmina-studio-v4/Carmina_Studio_V4.exe) |
+| [Carmina Studio V5](https://home.korento.workers.dev/carmina-studio/) | Dark-ambient music studio: piano, synths, choirs, arpeggiator, loop mode, one-click random songs (Windows) | [EXE](https://github.com/donde94/Software/releases/download/carmina-studio-v5/Carmina_Studio_V5.exe) |
 
 > **Runeforge** runs entirely in your web browser. No download or installation required.
 <table>
@@ -27,7 +27,7 @@ Welcome! Check out the links below to view my projects.
 </tr>
 <tr>
 <td width="50%" align="center"><a href="https://home.korento.workers.dev/software/#notetaker"><img src="https://home.korento.workers.dev/software/images/notetaker.png" alt="Notetaker" height="220" /></a><br><b><a href="https://home.korento.workers.dev/software/#notetaker">Notetaker ▸</a></b><br><sub>Android app · save quotes from books</sub></td>
-<td width="50%" align="center"><a href="https://home.korento.workers.dev/software/#carmina-studio"><img src="https://home.korento.workers.dev/software/images/carmina-studio.webp" alt="Carmina Studio" height="220" /></a><br><b><a href="https://home.korento.workers.dev/software/#carmina-studio">Carmina Studio ▸</a></b><br><sub>Windows app · dark-ambient music sketchpad</sub></td>
+<td width="50%" align="center"><a href="https://home.korento.workers.dev/carmina-studio/"><img src="https://home.korento.workers.dev/carmina-studio/images/thumbnail.webp" alt="Carmina Studio" height="220" /></a><br><b><a href="https://home.korento.workers.dev/carmina-studio/">Carmina Studio ▸</a></b><br><sub>Windows app · dark-ambient music studio · V5</sub></td>
 </tr>
 <tr>
 <td colspan="2" align="center"><b>More coming soon</b><br><sub>Follow the <a href="https://home.korento.workers.dev">website</a> for new projects</sub></td>
