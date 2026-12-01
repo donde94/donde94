@@ -10,6 +10,16 @@ Welcome! Check out the links below to view my projects.
   <a href="https://www.youtube.com/@KorentoInteractive"><img alt="YouTube" src="https://img.shields.io/badge/YouTube-Korento%20Interactive-FF0000?style=for-the-badge&logo=youtube&logoColor=white" /></a>
 </p>
 
+## Games
+### [All games →](https://home.korento.workers.dev/games/)
+
+<table>
+<tr>
+<td width="50%" align="center"><a href="https://home.korento.workers.dev/games/#aurinko"><img src="https://home.korento.workers.dev/games/images/aurinko-cover.webp" alt="AURINKO" height="220" /></a><br><b><a href="https://home.korento.workers.dev/games/#aurinko">AURINKO ▸</a></b><br><sub>Android game · calm sunbeam puzzle · free</sub><br><a href="https://home.korento.workers.dev/games/aurinko/AURINKO.apk">⬇ Download APK</a></td>
+<td width="50%" align="center"><a href="https://home.korento.workers.dev/carmina/"><img src="https://home.korento.workers.dev/carmina/images/spell-hud.webp" alt="Carmina Mortis" height="220" /></a><br><b><a href="https://home.korento.workers.dev/carmina/">Carmina Mortis ▸</a></b><br><sub>Dark atmospheric ARPG · in development</sub></td>
+</tr>
+</table>
+
 ## Software and Apps
 ### [Browse all apps →](https://github.com/donde94/Software)
 
