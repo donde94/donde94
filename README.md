@@ -4,7 +4,7 @@ This is more of a personal library without any organizing, so check out my offic
 *Korento stands for "Dragonfly" in Finnish language*.
 
 <p align="center">
-  <a href="https://home.korento.workers.dev"><img width="560" alt="Visit the official website: home.korento.workers.dev" src="website-button.svg" /></a>
+  <a href="https://www.korentointeractive.com"><img width="100%" alt="Visit my official website: www.korentointeractive.com" src="website-banner.webp" /></a>
 </p>
 <p align="center"><b>Games · Runeforge HUD designer · Devlog · Apps</b></p>
 <p align="center">
@@ -16,24 +16,24 @@ This is more of a personal library without any organizing, so check out my offic
 
 | App | What | Download |
 |---|---|---|
-| [AURINKO](https://home.korento.workers.dev/games/#aurinko) | Calm sunbeam puzzle with infinite levels and a gem shop (Android game) | [APK](https://home.korento.workers.dev/games/aurinko/AURINKO.apk) |
-| [Runeforge (Beta)](https://home.korento.workers.dev/runeforge/) | RPG HUD designer: bars, orbs, frames & menus, PNG export (web app) | [Open in browser](https://home.korento.workers.dev/runeforge/) |
+| [AURINKO](https://www.korentointeractive.com/games/#aurinko) | Calm sunbeam puzzle with infinite levels and a gem shop (Android game) | [APK](https://www.korentointeractive.com/games/aurinko/AURINKO.apk) |
+| [Runeforge (Beta)](https://www.korentointeractive.com/runeforge/) | RPG HUD designer: bars, orbs, frames & menus, PNG export (web app) | [Open in browser](https://www.korentointeractive.com/runeforge/) |
 | [BETA-Notetaker](https://github.com/donde94/Software/releases/tag/notetaker-v0.55) | Save quotes from books (photo and typed) (Android) | [APK](https://github.com/donde94/Software/releases?q=notetaker) |
-| [Carmina Studio V5](https://home.korento.workers.dev/carmina-studio/) | Dark-ambient music studio: piano, synths, choirs, arpeggiator, loop mode, one-click random songs (Windows) | [EXE](https://github.com/donde94/Software/releases/download/carmina-studio-v5/Carmina_Studio_V5.exe) |
+| [Carmina Studio V5](https://www.korentointeractive.com/carmina-studio/) | Dark-ambient music studio: piano, synths, choirs, arpeggiator, loop mode, one-click random songs (Windows) | [EXE](https://github.com/donde94/Software/releases/download/carmina-studio-v5/Carmina_Studio_V5.exe) |
 
 > **Runeforge** runs entirely in your web browser. No download or installation required.
 <table>
 <tr>
-<td width="50%" align="center"><a href="https://home.korento.workers.dev/carmina/"><img src="https://home.korento.workers.dev/carmina/images/spell-hud.webp" alt="Carmina Mortis" height="220" /></a><br><b><a href="https://home.korento.workers.dev/carmina/">Carmina Mortis ▸</a></b><br><sub>Dark atmospheric ARPG · in development</sub></td>
-<td width="50%" align="center"><a href="https://home.korento.workers.dev/games/#aurinko"><img src="https://home.korento.workers.dev/games/images/aurinko-cover.webp" alt="AURINKO" height="220" /></a><br><b><a href="https://home.korento.workers.dev/games/#aurinko">AURINKO ▸</a></b><br><sub>Android game · sunbeam puzzle · infinite levels · free</sub></td>
+<td width="50%" align="center"><a href="https://www.korentointeractive.com/carmina/"><img src="https://www.korentointeractive.com/carmina/images/spell-hud.webp" alt="Carmina Mortis" height="220" /></a><br><b><a href="https://www.korentointeractive.com/carmina/">Carmina Mortis ▸</a></b><br><sub>Dark atmospheric ARPG · in development</sub></td>
+<td width="50%" align="center"><a href="https://www.korentointeractive.com/games/#aurinko"><img src="https://www.korentointeractive.com/games/images/aurinko-cover.webp" alt="AURINKO" height="220" /></a><br><b><a href="https://www.korentointeractive.com/games/#aurinko">AURINKO ▸</a></b><br><sub>Android game · sunbeam puzzle · infinite levels · free</sub></td>
 </tr>
 <tr>
-<td width="50%" align="center"><a href="https://home.korento.workers.dev/carmina-studio/"><img src="https://home.korento.workers.dev/carmina-studio/images/thumbnail.webp?v=3" alt="Carmina Studio" height="220" /></a><br><b><a href="https://home.korento.workers.dev/carmina-studio/">Carmina Studio ▸</a></b><br><sub>Windows app · dark-ambient music studio · V5</sub></td>
-<td width="50%" align="center"><a href="https://home.korento.workers.dev/runeforge/"><img src="https://home.korento.workers.dev/runeforge/images/thumbnail.webp" alt="Runeforge" height="220" /></a><br><b><a href="https://home.korento.workers.dev/runeforge/">Runeforge ▸</a></b><br><sub>RPG HUD designer · free in your browser</sub></td>
+<td width="50%" align="center"><a href="https://www.korentointeractive.com/carmina-studio/"><img src="https://www.korentointeractive.com/carmina-studio/images/thumbnail.webp?v=3" alt="Carmina Studio" height="220" /></a><br><b><a href="https://www.korentointeractive.com/carmina-studio/">Carmina Studio ▸</a></b><br><sub>Windows app · dark-ambient music studio · V5</sub></td>
+<td width="50%" align="center"><a href="https://www.korentointeractive.com/runeforge/"><img src="https://www.korentointeractive.com/runeforge/images/thumbnail.webp" alt="Runeforge" height="220" /></a><br><b><a href="https://www.korentointeractive.com/runeforge/">Runeforge ▸</a></b><br><sub>RPG HUD designer · free in your browser</sub></td>
 </tr>
 <tr>
-<td width="50%" align="center"><a href="https://home.korento.workers.dev/software/#notetaker"><img src="https://home.korento.workers.dev/software/images/notetaker.png" alt="Notetaker" height="220" /></a><br><b><a href="https://home.korento.workers.dev/software/#notetaker">Notetaker ▸</a></b><br><sub>Android app · save quotes from books</sub></td>
-<td width="50%" align="center"><b>More coming soon</b><br><sub>Follow the <a href="https://home.korento.workers.dev">website</a> for new projects</sub></td>
+<td width="50%" align="center"><a href="https://www.korentointeractive.com/software/#notetaker"><img src="https://www.korentointeractive.com/software/images/notetaker.png" alt="Notetaker" height="220" /></a><br><b><a href="https://www.korentointeractive.com/software/#notetaker">Notetaker ▸</a></b><br><sub>Android app · save quotes from books</sub></td>
+<td width="50%" align="center"><b>More coming soon</b><br><sub>Follow the <a href="https://www.korentointeractive.com">website</a> for new projects</sub></td>
 </tr>
 </table>
 
