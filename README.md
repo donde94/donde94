@@ -15,7 +15,7 @@ Welcome! Check out the links below to view my projects.
 
 | App | What | Download |
 |---|---|---|
-| [AURINKO](https://home.korento.workers.dev/games/#aurinko) | Calm sunbeam puzzle on a sunset sea (Android game) | [APK](https://home.korento.workers.dev/games/aurinko/AURINKO.apk) |
+| [AURINKO](https://home.korento.workers.dev/games/#aurinko) | Calm sunbeam puzzle with infinite levels and a gem shop (Android game) | [APK](https://home.korento.workers.dev/games/aurinko/AURINKO.apk) |
 | [Runeforge (Beta)](https://home.korento.workers.dev/runeforge/) | RPG HUD designer: bars, orbs, frames & menus, PNG export (web app) | [Open in browser](https://home.korento.workers.dev/runeforge/) |
 | [BETA-Notetaker](https://github.com/donde94/Software/releases/tag/notetaker-v0.55) | Save quotes from books (photo and typed) (Android) | [APK](https://github.com/donde94/Software/releases?q=notetaker) |
 | [Carmina Studio V5](https://home.korento.workers.dev/carmina-studio/) | Dark-ambient music studio: piano, synths, choirs, arpeggiator, loop mode, one-click random songs (Windows) | [EXE](https://github.com/donde94/Software/releases/download/carmina-studio-v5/Carmina_Studio_V5.exe) |
@@ -24,7 +24,7 @@ Welcome! Check out the links below to view my projects.
 <table>
 <tr>
 <td width="50%" align="center"><a href="https://home.korento.workers.dev/carmina/"><img src="https://home.korento.workers.dev/carmina/images/spell-hud.webp" alt="Carmina Mortis" height="220" /></a><br><b><a href="https://home.korento.workers.dev/carmina/">Carmina Mortis ▸</a></b><br><sub>Dark atmospheric ARPG · in development</sub></td>
-<td width="50%" align="center"><a href="https://home.korento.workers.dev/games/#aurinko"><img src="https://home.korento.workers.dev/games/images/aurinko-cover.webp" alt="AURINKO" height="220" /></a><br><b><a href="https://home.korento.workers.dev/games/#aurinko">AURINKO ▸</a></b><br><sub>Android game · calm sunbeam puzzle · free</sub></td>
+<td width="50%" align="center"><a href="https://home.korento.workers.dev/games/#aurinko"><img src="https://home.korento.workers.dev/games/images/aurinko-cover.webp" alt="AURINKO" height="220" /></a><br><b><a href="https://home.korento.workers.dev/games/#aurinko">AURINKO ▸</a></b><br><sub>Android game · sunbeam puzzle · infinite levels · free</sub></td>
 </tr>
 <tr>
 <td width="50%" align="center"><a href="https://home.korento.workers.dev/carmina-studio/"><img src="https://home.korento.workers.dev/carmina-studio/images/thumbnail.webp?v=3" alt="Carmina Studio" height="220" /></a><br><b><a href="https://home.korento.workers.dev/carmina-studio/">Carmina Studio ▸</a></b><br><sub>Windows app · dark-ambient music studio · V5</sub></td>
