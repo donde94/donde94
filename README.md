@@ -1,4 +1,4 @@
-# Korento Interactive 
+# Korento Interactive / My Personal Library
 Welcome! Check out the links below to view my projects.  
 This is more of a personal library without any organizing, so check out my official website for Korento website!  
 *Korento stands for "Dragonfly" in Finnish language*.
