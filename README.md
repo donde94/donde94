@@ -43,12 +43,6 @@ This is more of a personal library without any organizing, so check out my offic
 <img src="https://github.com/donde94/donde94/blob/main/SpellHUDCarminaMortis.gif" width="100%" />
 <img src="carmina_visio_board.webp" alt="Carmina Mortis design board" width="100%" />
 <img src="https://github.com/donde94/donde94/blob/main/%7BD1F112A7-4B3D-4685-A28D-6324EA474C96%7D.png" width="100%" />
-<p align="center">
-  <img src="https://github.com/donde94/donde94/blob/main/38584390.800000004_%7BCC6E1106-95BC-4727-A833-972973087B17%7D.png" alt="HUD1" width="80%" />
-</p>
-<p align="center">
-  <img src="https://github.com/donde94/donde94/blob/main/38649657.9_%7BC5D7D14A-92D3-4553-B91E-8064C3E93B0E%7D.png" alt="HUD2" height="220" />
-</p>
 
 
 
