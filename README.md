@@ -41,6 +41,7 @@ This is more of a personal library without any organizing, so check out my offic
 <h3>Slow, isometric ARPG with Dark Souls grim feel and religious fanaticism theme, inspired by games like Diablo & Dark Souls but striving for exploration and story more than just slaying enemies for loot.</h3>
 <h3>EARLY PROTOTYPE VIDEO:</h3> https://www.youtube.com/watch?v=v8YCrRBdSWw
 <img src="https://github.com/donde94/donde94/blob/main/SpellHUDCarminaMortis.gif" width="100%" />
+<img src="carmina_update_dec_1-5.webp" alt="Carmina Mortis update 1–5 December 2026" width="100%" />
 <img src="carmina_visio_board.webp" alt="Carmina Mortis design board" width="100%" />
 <img src="https://github.com/donde94/donde94/blob/main/%7BD1F112A7-4B3D-4685-A28D-6324EA474C96%7D.png" width="100%" />
 
