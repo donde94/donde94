@@ -41,19 +41,16 @@ This is more of a personal library without any organizing, so check out my offic
 <h3>Slow, isometric ARPG with Dark Souls grim feel and religious fanaticism theme, inspired by games like Diablo & Dark Souls but striving for exploration and story more than just slaying enemies for loot.</h3>
 <h3>EARLY PROTOTYPE VIDEO:</h3> https://www.youtube.com/watch?v=v8YCrRBdSWw
 <img src="https://github.com/donde94/donde94/blob/main/SpellHUDCarminaMortis.gif" width="100%" />
-<img src="https://github.com/donde94/donde94/blob/main/%7B769E5742-A803-47F8-9AB3-24531D2DE3BA%7D.png" width="100%" />
+<img src="carmina_visio_board.webp" alt="Carmina Mortis design board" width="100%" />
 <img src="https://github.com/donde94/donde94/blob/main/%7BD1F112A7-4B3D-4685-A28D-6324EA474C96%7D.png" width="100%" />
 <p align="center">
   <img src="https://github.com/donde94/donde94/blob/main/38584390.800000004_%7BCC6E1106-95BC-4727-A833-972973087B17%7D.png" alt="HUD1" width="80%" />
 </p>
 <p align="center">
   <img src="https://github.com/donde94/donde94/blob/main/38649657.9_%7BC5D7D14A-92D3-4553-B91E-8064C3E93B0E%7D.png" alt="HUD2" height="220" />
-  <img src="https://github.com/donde94/donde94/blob/main/38770652.300000004_%7BF04F80C6-2001-4AA4-BCF5-D606FE86C803%7D.png" alt="HUD3" height="440" />
 </p>
 
 
-<img src="https://github.com/donde94/donde94/blob/main/%7B165286E1-ED75-4F5D-BC74-F474BD1ADDE3%7D.png" width="100%" />
-<img src="https://github.com/donde94/donde94/blob/main/carmina_devLog.jpg">
 
 
 
