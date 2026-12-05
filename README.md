@@ -94,7 +94,7 @@ Developed in Unreal Engine 5.
 
 **Over 15 years of experience** in various fields of IT, creative work and customer service. I produce electronic music and play multiple instruments. I love arts and all sorts of creative work, and my passion lies in video games!  
 For now I am devoted to game development mainly!  
-I have experience in programming languages but have shifted to AI tools, since I am doing all the works myself alone without any sort of budget but a 20€ monthly sub. Quality is the mattering factor for me and I hope to please others with that aspect!  
+I have experience in programming languages but have shifted to AI tools, since I am doing all the work myself alone without any sort of budget but a 20€ monthly sub. I study and practice daily with these new tools and have already gained amazing amount of knowledge in a brief period. 
 
 
 📫 Feel free to contact me: **korentointeractive@gmail.com**
