@@ -37,6 +37,27 @@ This is more of a personal library without any organizing, so check out my offic
 </tr>
 </table>
 
+<h1>Vaihda - Drag &amp; Drop Docker AIO</h1>
+
+> 🧪 *Running stable-version tests currently before full release*
+
+<img src="vaihda-tabs.webp" alt="Vaihda tab bar with Steam, GitHub, Claude and File Explorer" width="100%" />
+
+<img src="vaihda-dock.webp" alt="Vaihda with GitHub, a game, Claude and File Explorer docked side by side" width="100%" />
+
+**Drag any program into Vaihda and it becomes part of your workspace.** Real desktop apps, not just web pages: Steam chat, Discord, games, File Explorer and your browser, side by side in one window.
+
+- 🖱️ **Drag & drop any app:** grab a window or an .exe and drop it in
+- 📐 **Resize and arrange freely:** every docked app scales to the space you give it
+- 🪟 **Real Windows programs**, not only websites like other tab managers
+- 🗂️ **Tabs for everything:** apps, browsers and folders, one click apart
+- ▶️ **Watch while you work:** fullscreen that knows its place
+- 📻 **Music & ambience built in**, themes, layouts and 4 languages
+
+🔒 No account, no tracking, no ads.
+
+📥 Release coming soon: [read more on korentointeractive.com](https://www.korentointeractive.com/software/#vaihda)
+
 <h1>Carmina Mortis (in active development)</h1>
 <h3>Slow, isometric ARPG with Dark Souls grim feel and religious fanaticism theme, inspired by games like Diablo & Dark Souls but striving for exploration and story more than just slaying enemies for loot.</h3>
 <h3>EARLY PROTOTYPE VIDEO:</h3> https://www.youtube.com/watch?v=v8YCrRBdSWw
