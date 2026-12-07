@@ -45,6 +45,11 @@ This is more of a personal library without any organizing, so check out my offic
 
 <img src="vaihda-dock.webp" alt="Vaihda with GitHub, a game, Claude and File Explorer docked side by side" width="100%" />
 
+<table><tr>
+<td width="50%"><img src="vaihda-glass.webp" alt="Vaihda in the Glass theme" width="100%" /></td>
+<td width="50%"><img src="vaihda-retro.webp" alt="Vaihda in the Retro theme" width="100%" /></td>
+</tr></table>
+
 **Drag any program into Vaihda and it becomes part of your workspace.** Real desktop apps, not just web pages: Steam chat, Discord, games, File Explorer and your browser, side by side in one window.
 
 - 🖱️ **Drag & drop any app:** grab a window or an .exe and drop it in
