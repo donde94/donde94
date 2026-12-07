@@ -61,6 +61,10 @@ This is more of a personal library without any organizing, so check out my offic
 - 🪟 **Real Windows programs**, not only websites like other tab managers
 - 🗂️ **Tabs for everything:** apps, browsers and folders, one click apart
 - ▶️ **Watch while you work:** fullscreen that knows its place
+- 🚀 **Desktop shortcuts:** drop an .exe or .lnk on Vaihda, double-click and it opens docked inside
+- ⌨️ **Alt+Q switcher** and a top-bar dock of open apps, like your own taskbar
+- 🖼️ **Paste images with Ctrl+V** and pin notes anywhere
+- 🎮 **3 built-in games:** Snake, Space Invaders and Aurinko
 - 📻 **Music & ambience built in**, themes, layouts and 4 languages
 
 🔒 No account, no tracking, no ads.
