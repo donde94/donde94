@@ -37,7 +37,7 @@ This is more of a personal library without any organizing, so check out my offic
 </tr>
 </table>
 
-<h1>Vaihda - Drag &amp; Drop Docker AIO</h1>
+<h1>Vaihda - Drag &amp; Drop Desktop AIO</h1>
 
 > 🧪 *Running stable-version tests currently before full release*
 
