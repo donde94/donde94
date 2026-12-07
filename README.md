@@ -49,6 +49,10 @@ This is more of a personal library without any organizing, so check out my offic
 <td width="50%"><img src="vaihda-glass.webp" alt="Vaihda in the Glass theme" width="100%" /></td>
 <td width="50%"><img src="vaihda-retro.webp" alt="Vaihda in the Retro theme" width="100%" /></td>
 </tr></table>
+<table><tr>
+<td width="50%"><img src="vaihda-workspace.webp" alt="Vaihda with Qwen, Brave, Claude and a game docked in a grid" width="100%" /></td>
+<td width="50%"><img src="vaihda-music.webp" alt="Vaihda with YouTube in Brave, Qwen, Claude and the music panel" width="100%" /></td>
+</tr></table>
 
 **Drag any program into Vaihda and it becomes part of your workspace.** Real desktop apps, not just web pages: Steam chat, Discord, games, File Explorer and your browser, side by side in one window.
 
