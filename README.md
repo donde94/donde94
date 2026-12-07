@@ -37,7 +37,7 @@ This is more of a personal library without any organizing, so check out my offic
 </tr>
 </table>
 
-<img src="vaihda-logo.webp" alt="Vaihda logo" width="420" />
+<img src="vaihda-logo.webp" alt="Vaihda" width="100%" />
 
 <h1>Vaihda - Drag &amp; Drop Desktop AIO</h1>
 
