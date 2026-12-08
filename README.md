@@ -39,41 +39,23 @@ This is more of a personal library without any organizing, so check out my offic
 
 <img src="vaihda-banner.webp" alt="Vaihda" width="100%" />
 
-<h1>Vaihda - Drag &amp; Drop Desktop AIO</h1>
+<h1>Vaihda - Drag &amp; Drop Desktop Organizer</h1>
 
-> 🧪 *Running stable-version tests currently before full release*
+**A calm side desk for Windows.** Drag apps, websites and images onto one clean desk and switch between them in one click. Free, no account, no ads, no tracking.
 
-<img src="vaihda-tabs.webp" alt="Vaihda tab bar with Steam, GitHub, Claude and File Explorer" width="100%" />
+### ⬇ [Download Vaihda v1.0.1](https://github.com/donde94/Vaihda-desktop/releases/latest) · ▶ [Watch the video](https://www.youtube.com/watch?v=rZKb-J5HydU) · 🌐 [Website](https://www.korentointeractive.com/software/#vaihda)
 
 <img src="vaihda-music.webp" alt="Vaihda with YouTube in Brave, Qwen, Claude and the music panel" width="100%" />
 
 <table><tr>
+<td width="50%"><img src="vaihda-workspace.webp" alt="Vaihda with apps docked in a grid" width="100%" /></td>
 <td width="50%"><img src="vaihda-glass.webp" alt="Vaihda in the Glass theme" width="100%" /></td>
-<td width="50%"><img src="vaihda-retro.webp" alt="Vaihda in the Retro theme" width="100%" /></td>
-</tr></table>
-<table><tr>
-<td width="50%"><img src="vaihda-workspace.webp" alt="Vaihda with Qwen, Brave, Claude and a game docked in a grid" width="100%" /></td>
-<td width="50%"><img src="vaihda-dock.webp" alt="Vaihda with GitHub, a game, Claude and File Explorer docked side by side" width="100%" /></td>
 </tr></table>
 
-<img src="vaihda-shortcuts.webp" alt="Vaihda keyboard shortcuts panel" width="100%" />
-
-**Drag any program into Vaihda and it becomes part of your workspace.** Real desktop apps, not just web pages: Steam chat, Discord, games, File Explorer and your browser, side by side in one window.
-
-- 🖱️ **Drag & drop any app:** grab a window or an .exe and drop it in
-- 📐 **Resize and arrange freely:** every docked app scales to the space you give it
-- 🪟 **Real Windows programs**, not only websites like other tab managers
-- 🗂️ **Tabs for everything:** apps, browsers and folders, one click apart
-- ▶️ **Watch while you work:** fullscreen that knows its place
-- 🚀 **Desktop shortcuts:** drop an .exe or .lnk on Vaihda, double-click and it opens docked inside
-- ⌨️ **Alt+Q switcher** and a top-bar dock of open apps, like your own taskbar
-- 🖼️ **Paste images with Ctrl+V** and pin notes anywhere
-- 🎮 **3 built-in games:** Snake, Space Invaders and Aurinko
-- 📻 **Music & ambience built in**, themes, layouts and 4 languages
-
-🔒 No account, no tracking, no ads.
-
-📥 Release coming soon: [read more on korentointeractive.com](https://www.korentointeractive.com/software/#vaihda)
+- 🖱️ **Drag & drop real Windows apps**, websites, shortcuts and images into one window
+- 📐 **Layouts in one click**, tabs and an Alt+Q switcher
+- 📻 **Built-in radio & ambience**, themes, profiles and 4 languages
+- 🖼️ **Paste screenshots** with Ctrl+V
 
 <h1>Carmina Mortis (in active development)</h1>
 <h3>Slow, isometric ARPG with Dark Souls grim feel and religious fanaticism theme, inspired by games like Diablo & Dark Souls but striving for exploration and story more than just slaying enemies for loot.</h3>
