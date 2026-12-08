@@ -28,12 +28,12 @@ This is more of a personal library without any organizing, so check out my offic
 <td width="50%" align="center"><a href="https://www.korentointeractive.com/games/#aurinko"><img src="https://www.korentointeractive.com/games/images/aurinko-cover.webp" alt="AURINKO" height="220" /></a><br><b><a href="https://www.korentointeractive.com/games/#aurinko">AURINKO ▸</a></b><br><sub>Android game · sunbeam puzzle · infinite levels · free</sub></td>
 </tr>
 <tr>
+<td width="50%" align="center"><a href="https://github.com/donde94/Vaihda-desktop/releases/latest"><img src="https://www.korentointeractive.com/software/images/vaihda-banner.webp" alt="Vaihda" height="220" /></a><br><b><a href="https://github.com/donde94/Vaihda-desktop/releases/latest">Vaihda ▸</a></b><br><sub>Windows app · drag &amp; drop desktop organizer · free</sub></td>
 <td width="50%" align="center"><a href="https://www.korentointeractive.com/carmina-studio/"><img src="https://www.korentointeractive.com/carmina-studio/images/thumbnail.webp?v=3" alt="Carmina Studio" height="220" /></a><br><b><a href="https://www.korentointeractive.com/carmina-studio/">Carmina Studio ▸</a></b><br><sub>Windows app · dark-ambient music studio · V5</sub></td>
-<td width="50%" align="center"><a href="https://www.korentointeractive.com/runeforge/"><img src="https://www.korentointeractive.com/runeforge/images/thumbnail.webp" alt="Runeforge" height="220" /></a><br><b><a href="https://www.korentointeractive.com/runeforge/">Runeforge ▸</a></b><br><sub>RPG HUD designer · free in your browser</sub></td>
 </tr>
 <tr>
+<td width="50%" align="center"><a href="https://www.korentointeractive.com/runeforge/"><img src="https://www.korentointeractive.com/runeforge/images/thumbnail.webp" alt="Runeforge" height="220" /></a><br><b><a href="https://www.korentointeractive.com/runeforge/">Runeforge ▸</a></b><br><sub>RPG HUD designer · free in your browser</sub></td>
 <td width="50%" align="center"><a href="https://www.korentointeractive.com/software/#notetaker"><img src="https://www.korentointeractive.com/software/images/notetaker.png" alt="Notetaker" height="220" /></a><br><b><a href="https://www.korentointeractive.com/software/#notetaker">Notetaker ▸</a></b><br><sub>Android app · save quotes from books</sub></td>
-<td width="50%" align="center"><b>More coming soon</b><br><sub>Follow the <a href="https://www.korentointeractive.com">website</a> for new projects</sub></td>
 </tr>
 </table>
 
