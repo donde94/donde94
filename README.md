@@ -17,9 +17,10 @@ This is more of a personal library without any organizing, so check out my offic
 | App | What | Download |
 |---|---|---|
 | [AURINKO](https://www.korentointeractive.com/games/#aurinko) | Calm sunbeam puzzle with infinite levels and a gem shop (Android game) | [APK](https://www.korentointeractive.com/games/aurinko/AURINKO.apk) |
+| [Vaihda](https://github.com/donde94/Vaihda-desktop) | Drag & drop desktop organizer: apps, sites and images side by side, built-in radio, themes (Windows) | [EXE](https://github.com/donde94/Vaihda-desktop/releases/download/v1.0.1/Vaihda-setup-v1.0.1.exe) · [ZIP](https://github.com/donde94/Vaihda-desktop/releases/download/v1.0.1/Vaihda-v1.0.1.zip) |
 | [Runeforge (Beta)](https://www.korentointeractive.com/runeforge/) | RPG HUD designer: bars, orbs, frames & menus, PNG export (web app) | [Open in browser](https://www.korentointeractive.com/runeforge/) |
-| [BETA-Notetaker](https://github.com/donde94/Software/releases/tag/notetaker-v0.55) | Save quotes from books (photo and typed) (Android) | [APK](https://github.com/donde94/Software/releases?q=notetaker) |
 | [Carmina Studio V5](https://www.korentointeractive.com/carmina-studio/) | Dark-ambient music studio: piano, synths, choirs, arpeggiator, loop mode, one-click random songs (Windows) | [EXE](https://github.com/donde94/Software/releases/download/carmina-studio-v5/Carmina_Studio_V5.exe) |
+| [BETA-Notetaker](https://github.com/donde94/Software/releases/tag/notetaker-v0.55) | Save quotes from books (photo and typed) (Android) | [APK](https://github.com/donde94/Software/releases?q=notetaker) |
 
 > **Runeforge** runs entirely in your web browser. No download or installation required.
 <table>
