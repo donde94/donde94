@@ -38,13 +38,13 @@ This is more of a personal library without any organizing, so check out my offic
 </tr>
 </table>
 
-<img src="vaihda-banner.webp" alt="Vaihda" width="100%" />
+<a href="https://github.com/donde94/Vaihda-desktop/releases/latest"><img src="vaihda-banner.webp" alt="Vaihda" width="100%" /></a>
 
 <h1>Vaihda - Drag &amp; Drop Desktop Organizer</h1>
 
 **A calm side desk for Windows.** Drag apps, websites and images onto one clean desk and switch between them in one click. Free, no account, no ads, no tracking.
 
-### ⬇ [Download Vaihda v1.0.1](https://github.com/donde94/Vaihda-desktop/releases/latest) · ▶ [Watch the video](https://www.youtube.com/watch?v=rZKb-J5HydU) · 🌐 [Website](https://www.korentointeractive.com/software/#vaihda)
+### ⬇ [Download Vaihda v1.0.1](https://github.com/donde94/Vaihda-desktop/releases/latest) · ▶ [Watch the video](https://www.youtube.com/watch?v=rZKb-J5HydU) · 💻 [GitHub](https://github.com/donde94/Vaihda-desktop) · 🌐 [Website](https://www.korentointeractive.com/software/#vaihda)
 
 <img src="vaihda-music.webp" alt="Vaihda with YouTube in Brave, Qwen, Claude and the music panel" width="100%" />
 
