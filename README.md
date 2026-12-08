@@ -38,7 +38,7 @@ This is more of a personal library without any organizing, so check out my offic
 </tr>
 </table>
 
-<a href="https://github.com/donde94/Vaihda-desktop/releases/latest"><img src="vaihda-banner.webp" alt="Vaihda" width="100%" /></a>
+<a href="https://github.com/donde94/Vaihda-desktop/releases/latest"><img src="vaihda-banner-neon.webp" alt="Vaihda" width="100%" /></a>
 
 <h1>Vaihda - Drag &amp; Drop Desktop Organizer</h1>
 
