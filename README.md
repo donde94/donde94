@@ -5,7 +5,7 @@ From Finland · non-profit · no accounts · no ads.
 *Korento = "dragonfly" in Finnish.*
 
 <p align="center">
-  <a href="https://www.korentointeractive.com"><img width="100%" alt="Korento Interactive" src="korentobanner_new.png" /></a>
+  <a href="https://www.korentointeractive.com"><img width="50%" alt="Korento Interactive" src="korentobanner_new.png" /></a>
 </p>
 <p align="center">
   <a href="https://www.youtube.com/@KorentoInteractive"><img alt="YouTube" src="https://img.shields.io/badge/YouTube-Korento%20Interactive-FF0000?style=for-the-badge&logo=youtube&logoColor=white" /></a>
