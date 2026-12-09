@@ -21,7 +21,7 @@
 <td width="50%" align="center"><a href="https://www.korentointeractive.com/carmina-studio/"><img src="https://www.korentointeractive.com/carmina-studio/images/thumbnail.webp?v=3" alt="Carmina Studio" height="220" /></a><br><b><a href="https://www.korentointeractive.com/carmina-studio/">Carmina Studio ▸</a></b><br><sub>Windows app · dark-ambient music studio · V5</sub></td>
 </tr>
 <tr>
-<td width="50%" align="center"><a href="https://www.korentointeractive.com/runeforge/"><img src="https://www.korentointeractive.com/runeforge/images/thumbnail.webp" alt="Runeforge" height="220" /></a><br><b><a href="https://www.korentointeractive.com/runeforge/">Runeforge ▸</a></b><br><sub>RPG HUD designer · free in your browser</sub></td>
+<td width="50%" align="center"><a href="https://www.korentointeractive.com/runeforge/"><img src="https://www.korentointeractive.com/runeforge/images/thumbnail-v6.webp" alt="Runeforge" height="220" /></a><br><b><a href="https://www.korentointeractive.com/runeforge/">Runeforge ▸</a></b><br><sub>RPG HUD designer · free in your browser</sub></td>
 <td width="50%" align="center"><a href="https://www.korentointeractive.com/software/#notetaker"><img src="https://www.korentointeractive.com/software/images/notetaker.png" alt="Notetaker" height="220" /></a><br><b><a href="https://www.korentointeractive.com/software/#notetaker">Notetaker ▸</a></b><br><sub>Android app · save quotes from books</sub></td>
 </tr>
 </table>
