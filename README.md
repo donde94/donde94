@@ -1,6 +1,6 @@
 # Korento Interactive
 
-**One man with a computer, from Finland.** Small games and desktop tools made as a personal hobby. Free, non-profit, no accounts, no ads.
+**Korento Interactive - One man with a computer sharing his passion projects for free.** From Finland · non-profit · no accounts · no ads.
 *Korento = "dragonfly" in Finnish.*
 
 <p align="center">
