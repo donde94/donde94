@@ -1,6 +1,6 @@
 # Korento Interactive
 
-**Indie games & desktop tools from Finland.** Free, no accounts, no ads — built by one person, shipped for real.
+**One man with a computer, from Finland.** Small games and desktop tools made as a personal hobby. Free, non-profit, no accounts, no ads.
 *Korento = "dragonfly" in Finnish.*
 
 <p align="center">
@@ -28,7 +28,7 @@
 
 ---
 
-## 🖥️ Vaihda — a calm side desk for Windows `v1.0.1`
+## 🖥️ Vaihda — a calm side desk for Windows `v1.0.2`
 
 Drag apps, websites and images onto one clean desk. Switch layouts in one click, listen to built-in radio, pick your theme. **Free · no account · no ads · no tracking.**
 
@@ -82,12 +82,12 @@ Slow, atmospheric ARPG with a Dark Souls grim feel and religious fanaticism them
 
 </details>
 
-📓 **[Developer Diary →](https://github.com/donde94/DEV-DIARY)** — notes from daily practice and studies.
+📓 **[Developer Diary →](https://github.com/donde94/DEV-DIARY)** — notes from my hobby practice and studies.
 
 ---
 
 ## ✦ About
 
-15+ years across IT, creative work and customer service. Electronic music producer, multi-instrumentalist — now devoted to game & software development. I build everything solo with an AI-assisted workflow (Claude Code + Qwen) and ship it all for free.
+15+ years across IT, creative work and customer service. Electronic music producer and multi-instrumentalist. Making games and small apps is my personal hobby: I do it alone in my free time with AI tools (Claude Code + Qwen), just for fun and learning, and everything is free.
 
 📫 **korentointeractive@gmail.com** · 🌐 **[korentointeractive.com](https://www.korentointeractive.com)**
