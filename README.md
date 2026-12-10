@@ -29,7 +29,7 @@ From Finland · non-profit · no accounts · no ads.
 
 ---
 
-## 🖥️ Vaihda — a calm side desk for Windows `v1.0.3`
+## 🖥️ Vaihda — a calm side desk for Windows `v1.0.2`
 
 Drag apps, websites and images onto one clean desk. Switch layouts in one click, listen to built-in radio, pick your theme. **Free · no account · no ads · no tracking.**
 
