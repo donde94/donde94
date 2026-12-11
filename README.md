@@ -51,11 +51,11 @@ Drag apps, websites and images onto one clean desk. Switch layouts in one click,
 
 ---
 
+<a href="https://www.korentointeractive.com/carmina/"><img src="carmina-banner.webp" alt="Carmina Mortis — Kuoleman laulut" width="100%" /></a>
+
 ## ⚔️ Carmina Mortis — dark isometric ARPG *(in development)*
 
 Slow, atmospheric ARPG with a Dark Souls grim feel and religious fanaticism theme. Exploration and story over loot-slaying.
-
-<a href="https://www.korentointeractive.com/carmina/"><img src="carmina-banner.webp" alt="Carmina Mortis — Kuoleman laulut" width="100%" /></a>
 
 ### 🌐 [Game page & devlog](https://www.korentointeractive.com/carmina/) · ▶ [Early prototype video](https://www.youtube.com/watch?v=v8YCrRBdSWw)
 
