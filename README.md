@@ -29,22 +29,6 @@ From Finland · non-profit · no accounts · no ads.
 
 ---
 
-## ⚔️ Carmina Mortis — dark isometric ARPG *(in development)*
-
-Slow, atmospheric ARPG with a Dark Souls grim feel and religious fanaticism theme. Exploration and story over loot-slaying.
-
-<a href="https://www.korentointeractive.com/carmina/"><img src="carmina-banner.webp" alt="Carmina Mortis — Kuoleman laulut" width="100%" /></a>
-
-### 🌐 [Game page & devlog](https://www.korentointeractive.com/carmina/) · ▶ [Early prototype video](https://www.youtube.com/watch?v=v8YCrRBdSWw)
-
-### ✨ Spell HUD
-<img src="carminaspellhud_resize.gif" alt="Carmina Mortis Spell HUD" width="100%" />
-
-### 📓 Devlog — December 2026
-<img src="carmina_update_dec_1-5.webp" alt="Carmina Mortis update 1–5 December 2026" width="100%" />
-
----
-
 ## 🖥️ Vaihda — a calm side desk for Windows `v1.0.2`
 
 Drag apps, websites and images onto one clean desk. Switch layouts in one click, listen to built-in radio, pick your theme. **Free · no account · no ads · no tracking.**
@@ -64,6 +48,22 @@ Drag apps, websites and images onto one clean desk. Switch layouts in one click,
 - 🖼️ Paste screenshots with Ctrl+V
 
 <sub>Windows 10/11 (64-bit). Installer isn't code-signed yet → SmartScreen: **More info → Run anyway**. [Details & SHA256](https://github.com/donde94/Vaihda-desktop)</sub>
+
+---
+
+## ⚔️ Carmina Mortis — dark isometric ARPG *(in development)*
+
+Slow, atmospheric ARPG with a Dark Souls grim feel and religious fanaticism theme. Exploration and story over loot-slaying.
+
+<a href="https://www.korentointeractive.com/carmina/"><img src="carmina-banner.webp" alt="Carmina Mortis — Kuoleman laulut" width="100%" /></a>
+
+### 🌐 [Game page & devlog](https://www.korentointeractive.com/carmina/) · ▶ [Early prototype video](https://www.youtube.com/watch?v=v8YCrRBdSWw)
+
+### ✨ Spell HUD
+<img src="carminaspellhud_resize.gif" alt="Carmina Mortis Spell HUD" width="100%" />
+
+### 📓 Devlog — December 2026
+<img src="carmina_update_dec_1-5.webp" alt="Carmina Mortis update 1–5 December 2026" width="100%" />
 
 ---
 
