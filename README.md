@@ -13,7 +13,7 @@ From Finland · non-profit · no accounts · no ads.
 </p>
 
 <p align="center">
-  <a href="https://www.korentointeractive.com/diary/"><img width="100%" alt="Dev-Diary, December 2026: Free AI Stack. Click to read this month's developer journal" src="diary-december.webp" /></a>
+  <a href="https://www.korentointeractive.com/diary/"><img width="100%" alt="Dev-Diary, December 2026: Free AI Stack. Click to read this month's developer journal" src="diary-december-v2.webp" /></a>
 </p>
 
 <table>
