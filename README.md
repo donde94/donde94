@@ -5,11 +5,15 @@ From Finland · non-profit · no accounts · no ads.
 *Korento = "dragonfly" in Finnish.*
 
 <p align="center">
-  <a href="https://www.korentointeractive.com"><img width="60%" alt="Korento Interactive" src="korentobanner_new.png" /></a>
+  <a href="https://www.korentointeractive.com"><img width="70%" alt="www.korentointeractive.com" src="website-title.svg" /></a>
 </p>
 <p align="center">
   <a href="https://www.youtube.com/@KorentoInteractive"><img alt="YouTube" src="https://img.shields.io/badge/YouTube-Korento%20Interactive-FF0000?style=for-the-badge&logo=youtube&logoColor=white" /></a>
   <a href="mailto:korentointeractive@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Contact-email-blue?style=for-the-badge" /></a>
+</p>
+
+<p align="center">
+  <a href="https://www.korentointeractive.com/diary/"><img width="100%" alt="Dev-Diary, December 2026: Free AI Stack. Click to read this month's developer journal" src="diary-december.webp" /></a>
 </p>
 
 <table>
