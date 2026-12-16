@@ -98,3 +98,4 @@ Slow, atmospheric ARPG with a Dark Souls grim feel and religious fanaticism them
 15+ years across IT, creative work and customer service. Electronic music producer and multi-instrumentalist. Making games and small apps is my personal hobby: I do it alone in my free time with AI tools (Claude Code + Qwen), just for fun and learning, and everything is free.
 
 📫 **korentointeractive@gmail.com** · 🌐 **[korentointeractive.com](https://www.korentointeractive.com)**
+© 2026 Korento Interactive. All rights reserved. Terms: https://korentointeractive.com/about/#copyright
