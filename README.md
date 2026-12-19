@@ -55,9 +55,9 @@ Drag apps, websites and images onto one clean desk. Switch layouts in one click,
 
 ---
 
-## ⚔️ Carmina Mortis — dark isometric ARPG *(in development)*
+## ⚔️ Carmina Mortis — Dark Fantasy ARPG *(in development)*
 
-Slow, atmospheric ARPG with a Dark Souls grim feel and religious fanaticism theme. Exploration and story over loot-slaying.
+Slow, atmospheric ARPG with a Dark Souls grim feel and religious fanaticism theme. Exploration and story over loot-slaying. 2km x 2km Finnish landscape. Unreal Engine 5.
 
 <a href="https://www.korentointeractive.com/carmina/"><img src="carmina-banner.webp" alt="Carmina Mortis — Kuoleman laulut" width="100%" /></a>
 
