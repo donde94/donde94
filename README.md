@@ -16,7 +16,7 @@
   <a href="https://www.korentointeractive.com/diary/"><img width="100%" alt="Dev-Diary, December 2026: Free AI Stack. Click to read this month's developer journal" src="diary-december-v2.webp" /></a>
 </p>
 <a href="https://github.com/donde94/Korentowaves">
-  <img src="https://github.com/user-attachments/assets/1b5cbef3-fa33-4d8e-8fbb-1f58ebf6a0bc" width="45%" alt="Korentowaves">
+  <img src="https://github.com/user-attachments/assets/1b5cbef3-fa33-4d8e-8fbb-1f58ebf6a0bc" width="75%" alt="Korentowaves">
 </a>
 
 
